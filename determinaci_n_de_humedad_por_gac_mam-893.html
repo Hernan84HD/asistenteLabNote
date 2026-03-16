@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Determinación de Humedad por GAC (MAM-893)</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-content">
+            <a href="index.html" class="back-link">← Volver al inicio</a>
+            <h1>Determinación de Humedad por GAC (MAM-893)</h1>
+        </div>
+    </header>
+    <main class="container analysis-container">
+        <div class="analysis-section">
+            <h2>Título</h2>
+<ul>
+<li>Determinación de Humedad por GAC (MAM-893) [1].</li>
+</ul>
+
+<h2>Equipos Necesarios</h2>
+<ul>
+<li>Humedímetros Dickey-john GAC2100 [2].</li>
+</ul>
+
+<h2>Procedimiento Exacto y Desarrollo Completo del Análisis</h2>
+<ol>
+<li>Encender el equipo con la tecla ubicada en la parte posterior del mismo. Se
+enciende el Display con la posibilidad de seleccionar entre varios idiomas. 
+Pulsar la tecla "7" para idioma español [2].</li>
+<li>El Display pasa al Menú Principal, de las opciones que figuran, seleccionar
+"medir humedad" presionando la tecla "1" [3].</li>
+<li>El display pasa a la Selección de Grano, aquí se encuentran 8 páginas 
+detallando los distintos tipos de granos pudiendo pasar de la 1ra a la 8va y 
+viceversa con la tecla "Próxima página" y "Página anterior". Se utilizará la 
+curva de la oleaginosa o cereal que se desea medir [3].</li>
+<li>El equipo realiza auto pruebas durante unos segundos, luego aparece en el 
+display "Presione carga" [3].</li>
+<li>Se colocan 500 gr aproximadamente de la muestra sobre la tolva en la parte 
+superior del equipo [4].</li>
+<li>Se presiona la tecla "Carga" accionando así la compuerta que deja caer la 
+muestra hacia la celda de medición. Automáticamente el equipo enrasa la muestra
+dejando la cantidad necesaria para determinar el ensayo [4].</li>
+<li>Se espera aproximadamente 15 segundos hasta que finalice el ensayo, 
+apareciendo en el display el porcentaje de humedad obtenido [4].</li>
+<li>Presionar la tecla "descarga", para vaciar la muestra sobre la bandeja 
+recolectora [4].</li>
+<li>El equipo queda listo para una siguiente medición; en el caso de muestras 
+del mismo grano se procede nuevamente desde la carga de la muestra, y para 
+cambiar de grano se procede desde la selección en el menú [4].</li>
+</ol>
+
+<h2>Cálculos y Fórmulas (Ajuste de Humedad y Calibración)</h2>
+<ul>
+<li><strong>Ajuste del BIAS (Constante K1):</strong> Para desplazar la curva, 
+la constante K1 cuenta de 4 dígitos. El primer dígito identifica el signo (0 
+para ordenada positiva, 1 para ordenada negativa) y los 3 dígitos restantes son
+el valor absoluto de la ordenada al origen [5]. Para corregir la medición de 
+Humedad, se le resta el valor que mida en exceso o se le suma el valor que mida
+de menos [5].</li>
+<li><strong>Corrección del Control CHECKSUM (K8):</strong> Una vez ejecutada 
+cualquier modificación de constantes, se separan todas las constantes en 
+conjuntos de dos números de dos cifras y se suman todos los números 
+resultantes, EXCEPTO las dos últimas cifras de la constante K8 [6]. Con la suma
+obtenida se calcula el valor necesario para llegar al próximo número finalizado
+en 55, y este resultado reemplaza a los 2 últimos dígitos de la constante K8 
+[7].</li>
+<li><strong>Límites de Medición (K7):</strong> Los límites están en la 
+constante K7; los 2 primeros dígitos corresponden al límite superior y los 2 
+últimos al inferior (Ej: K7 = 2009 representa un Límite Superior del 20% y 
+Límite Inferior del 9%) [8].</li>
+</ul>
+
+<table border='1'>
+<tr>
+<th>Ejemplos de Cálculo de Ajuste de BIAS (K1) [5]</th>
+<th>Valor Inicial K1</th>
+<th>Desviación del GAC</th>
+<th>Nueva Ordenada Calculada</th>
+<th>Nuevo Valor K1</th>
+</tr>
+<tr>
+<td>Ordenada Positiva</td>
+<td>0567 (Ordenada = 56.7)</td>
+<td>Mide 0.7 en exceso</td>
+<td>56.0</td>
+<td>0560</td>
+</tr>
+<tr>
+<td>Ordenada Positiva</td>
+<td>0567 (Ordenada = 56.7)</td>
+<td>Mide 1.2 por defecto</td>
+<td>57.9</td>
+<td>0579</td>
+</tr>
+<tr>
+<td>Ordenada Negativa</td>
+<td>1053 (Ordenada = -5.3)</td>
+<td>Mide 0.7 en exceso</td>
+<td>-6.0</td>
+<td>1060</td>
+</tr>
+<tr>
+<td>Ordenada Negativa</td>
+<td>1053 (Ordenada = -5.3)</td>
+<td>Mide 1.2 por defecto</td>
+<td>-4.1</td>
+<td>1041</td>
+</tr>
+</table>
+<br>
+<table border='1'>
+<tr>
+<th>Modelo para la Suma de Control CHECKSUM K8 [6, 7]</th>
+</tr>
+<tr>
+<td>K1: XX + XX + K2: XX + XX + K3: XX + XX + K4: XX + XX + K5: XX + XX + K6: 
+XX + XX + K7: XX + XX + K8: XX + (Omitido) + K9: XX + XX</td>
+</tr>
+</table>
+
+<h2>Observaciones Extraídas</h2>
+<ul>
+<li><strong>Verificación de equipos:</strong> El equipo se verifica de manera 
+mensual comparando sus resultados con el método de secado por estufa en 
+laboratorio [9, 10]. Se eligen 10 muestras preparadas por el personal de 
+calada, se analizan por el método de referencia y se cargan los resultados en 
+un archivo Excel específico para cada matriz [9].</li>
+<li><strong>Ajustes operativos:</strong> Las disparidades detectadas entre el 
+equipo y la estufa se informan por correo electrónico [10]. En SECADORA Y 
+PRODUCCIÓN se hace un ajuste para minimizar la diferencia, mientras que en 
+CALADA se evalúa la modificación de las constantes de los equipos [10, 
+11].</li>
+<li><strong>Reporte de Errores Comunes:</strong> El equipo provee códigos de 
+error del 1 al 15. Entre ellos destacan problemas en la balanza (Errores 1, 2 y
+3), falla del mecanismo enrasador (Error 4), calibración inválida (Error 5), 
+mediciones y temperaturas fuera de límite (Errores 6 al 10), errores de memoria
+RAM (Errores 12 y 13) y batería agotada (Error 15) [11, 12].</li>
+<li><strong>Atención del Proveedor:</strong> IMPORTANTE: En todos los casos, de
+persistir algún problema o error en el sistema, se debe contactar directamente 
+al proveedor [13].</li>
+<li><strong>Seguridad Personal:</strong> Según el sector donde esté el equipo o
+el operador, se establecen requerimientos de protección obligatoria: casco, 
+protección ocular, calzado de seguridad, y de acuerdo al sector se requiere 
+protección respiratoria o auditiva; además de protección lumbar para el 
+traslado del equipo [14].</li>
+</ul>
+
+Conversation ID: c8944e83-dcf4-413f-bcc9-46074e7e3732
+Use --conversation-id for follow-up questions
+        </div>
+    </main>
+</body>
+</html>

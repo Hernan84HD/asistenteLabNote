@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Determinación de 1,2 y 1,3 diacilglicéridos en aceite (MAM-874)</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-content">
+            <a href="index.html" class="back-link">← Volver al inicio</a>
+            <h1>Determinación de 1,2 y 1,3 diacilglicéridos en aceite (MAM-874)</h1>
+        </div>
+    </header>
+    <main class="container analysis-container">
+        <div class="analysis-section">
+            <h2>Título</h2>
+<p>Determinación de 1,2 y 1,3 diacilgliceridos en aceite [1].</p>
+
+<h2>Equipos Necesarios</h2>
+<ul>
+    <li>Cromatógrafo HPLC (CRO-02) con detector ELSD (DET-01) [2].</li>
+    <li>Vortex [2].</li>
+    <li>Viales de 20 ml y de 2 ml [2].</li>
+    <li>Finntip repeater 50 ml [2].</li>
+    <li>Equipo de filtrado de solventes y filtros de nylon de 0,22 µm de poro y
+47 mm de diámetro [2].</li>
+    <li>Sonicador [2].</li>
+    <li>Balanza analítica (BAL-05 CROM), capaz de pesar con una precisión de 
+0.1 mg [2].</li>
+    <li>Micropipetas P1000 y P200 [2].</li>
+    <li>Matraz aforado de 100 ml clase A [2].</li>
+    <li>Termómetro de mercurio calibrado ASTM 12C [2].</li>
+    <li>Columna: Agilent Prep-Sil Scalar HPLC column; 4.6 x 150 mm, 10 µm 
+[2].</li>
+</ul>
+
+<h2>Procedimiento Paso a Paso y Desarrollo Completo del Análisis</h2>
+<ol>
+    <li><strong>Preparación de la muestra:</strong>
+        <ul>
+            <li>Mezclar hexano e isopropanol con una relación 9:1 (V/V) 
+[3].</li>
+            <li>Colocar un vial de 2 ml en la balanza y tarar [3].</li>
+            <li>Tomar 50 µL de aceite con micropipeta, llevarlos al vial y 
+registrar el peso (m1) [3].</li>
+            <li>Agregar 950 µl de la solución 9:1 de hexano e isopropanol con 
+la micropipeta [3].</li>
+            <li>Tapar el vial y agitar con vortex por 30 segundos [3].</li>
+            <li>Centrifugar el vial preparado durante 5 minutos a 2000 rpm y 
+colocarlo en el rack del inyector automático [3].</li>
+            <li>Cargar el método de análisis, armar una secuencia en el HPLC y 
+comenzar a correr la misma [3].</li>
+        </ul>
+    </li>
+    <li><strong>Preparación de la curva de calibración:</strong>
+        <ul>
+            <li>Pesar aproximadamente 60 ± 5 mg de cada uno de los reactivos 
+estándar (1,2-Dipalmitoyl-rac-glycerol y Glyceryl 1,3-dipalmitate) en un matraz
+aforado de 100 ml [4].</li>
+            <li>Completar el volumen del matraz con una mezcla 9:1 de hexano e 
+isopropanol hasta llegar a 1 cm antes del enrase y llevar a sonicar hasta su 
+disolución total [4].</li>
+            <li>Colocar el matraz en un baño a 20°C de acuerdo al termómetro y 
+completar el llenado hasta el enrase con la mezcla [4].</li>
+            <li>Utilizar la solución madre preparada como patrón de calibración
+en 6 niveles variando el volumen de inyección [4].</li>
+        </ul>
+    </li>
+    <li><strong>Preparación del control diario:</strong>
+        <ul>
+            <li>Preparar una solución idéntica a la descrita para la curva de 
+calibración [5].</li>
+            <li>Crear 2 métodos nuevos (control 1 y control 2) donde los 
+volúmenes de inyección de la muestra sean de 2 y 7 µl respectivamente, 
+cubriendo así concentraciones bajas y altas [5].</li>
+        </ul>
+    </li>
+    <li><strong>Identificación de picos y cuantificación:</strong>
+        <ul>
+            <li>Identificar los picos de ambos DAG (1,2-DAG y 1,3-DAG) mediante
+la comparación de los tiempos de retención con la curva de calibración 
+[6].</li>
+            <li>Cuantificar basándose en la relación entre la respuesta del 
+detector (área del pico) y la concentración de la muestra en el cromatograma 
+[7].</li>
+        </ul>
+    </li>
+</ol>
+
+<h2>Cálculos (Fórmulas)</h2>
+<table border='1'>
+    <tr>
+        <th>Determinación</th>
+        <th>Fórmula Utilizada</th>
+    </tr>
+    <tr>
+        <td>Concentración de la curva de calibración [8]</td>
+        <td>Concentración = (peso del std (mg) * Volumen de inyección de método
+(µl)) / (Volumen de inyección de la muestra de aceite (5µl) * 100 ml)</td>
+    </tr>
+    <tr>
+        <td>Porcentaje de recuperación del control (R%) [9]</td>
+        <td>R% = Ct * 100 / Cr<br><em>*Donde Ct es la concentración teórica y 
+Cr es la concentración real obtenida del cromatograma.</em></td>
+    </tr>
+    <tr>
+        <td>Concentración de la muestra (C) en % [7]</td>
+        <td>C = 10 ^ ((log (A) - b ) / m ) * 100 / m1<br><em>*Donde A es el 
+área del DAG, b es la ordenada al origen, m es la pendiente y m1 es el peso de 
+la muestra en mg.</em></td>
+    </tr>
+</table>
+
+<h2>Observaciones Extraídas</h2>
+<ul>
+    <li>Deben crearse 7 métodos de análisis en total: uno designado "Mix" para 
+las muestras de aceite y métodos designados "Mix 1" a "Mix 6" correspondientes 
+a cada nivel de la curva de calibración [10].</li>
+    <li>Todos los métodos son iguales excepto por el volumen de inyección, que 
+varía de 1 a 10 µl según el nivel [10].</li>
+    <li>El valor de recuperación (R%) del control diario debe situarse entre 
+95% y 105% para que la curva de calibración sea considerada válida [9].</li>
+    <li>Debido a que la respuesta del detector ELSD no es lineal a la 
+concentración, es estrictamente necesario aplicar propiedades de logaritmos 
+para poder rectificar la curva de calibración y cuantificar correctamente 
+[7].</li>
+    <li>Graficando log (área) vs log (concentración), el coeficiente de 
+correlación (R2) de la curva no debe ser inferior a 0.99; de lo contrario, se 
+deben repetir las inyecciones de la curva [11].</li>
+    <li>La respuesta del detector ELSD varía sensiblemente con los cambios de 
+temperatura, por lo que debe controlarse que la temperatura de la sala de 
+cromatografía permanezca estrictamente entre 20-24°C [11].</li>
+    <li>Durante la preparación de muestras y solventes, es un requisito de 
+seguridad obligatorio trabajar bajo campana extractora y utilizar equipo de 
+protección personal como guantes y lentes [12].</li>
+</ul>
+
+Conversation ID: d4758641-dccb-44aa-8edf-f32fdaa8ce83
+Use --conversation-id for follow-up questions
+        </div>
+    </main>
+</body>
+</html>

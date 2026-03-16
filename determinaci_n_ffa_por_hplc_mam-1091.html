@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Determinación FFA por HPLC (MAM-1091)</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-content">
+            <a href="index.html" class="back-link">← Volver al inicio</a>
+            <h1>Determinación FFA por HPLC (MAM-1091)</h1>
+        </div>
+    </header>
+    <main class="container analysis-container">
+        <div class="analysis-section">
+            <h2>Título</h2>
+<p>DETERMINACION FFA POR HPLC [1].</p>
+
+<h2>Equipos Necesarios</h2>
+<ul>
+  <li>Cromatógrafo HPLC (CRO-02) con detector ELSD (DET-01) [2].</li>
+  <li>Vortex [2].</li>
+  <li>Viales de 20ml y de 2 ml [2].</li>
+  <li>Finntip repeater 50ml [2].</li>
+  <li>Equipo de filtrado de solventes y filtros de nylon de 0,22 µm de poro y 
+47 mm de diámetro [2].</li>
+  <li>Sonicador [2].</li>
+  <li>Balanza analítica (BAL-05 CROM), capaz de pesar con una precisión de 0.1 
+mg [2].</li>
+  <li>Micropipetas P1000 y P200 [2, 3].</li>
+  <li>Matraz aforado de 50 ml clase A [3].</li>
+  <li>Termómetro de mercurio calibrado ASTM 12C [3].</li>
+  <li>Partes específicas del HPLC: Columna Agilent Prep-Sil Scalar (4.6 x 150 
+mm, 10 Um), Autosampler y Bomba cuaternaria [3, 4].</li>
+</ul>
+
+<h2>Procedimiento Exacto Paso a Paso</h2>
+<ol>
+  <li><strong>Preparación de la muestra:</strong> Mezclar hexano e isopropanol 
+con una relación 9:1 (V/V) [4].</li>
+  <li>Colocar un vial de 2 ml en la balanza y tarar [4].</li>
+  <li>Tomar 50 µL de aceite con micropipeta y llevarlos al vial, tomar el peso 
+(m1) [4].</li>
+  <li>Agregar 950 µl de la solución 9:1 de hexano:isopropanol con la 
+micropipeta, tapar el vial y agitar con vortex por 30 segundos [4].</li>
+  <li>Tomar el vial preparado y centrifugar durante 5 minutos a 2000 rpm y 
+colocarlo en el rack del inyector automático [4, 5].</li>
+  <li>Cargar el método de análisis, armar una secuencia en el HPLC y comenzar a
+correr la misma [5].</li>
+  <li><strong>Preparación de la curva de calibración:</strong> Pesar 
+aproximadamente 60 ± 5 mg del estándar de ácido palmítico en un matraz aforado 
+de 50 ml [6].</li>
+  <li>Completar el volumen del matraz con una mezcla (9:1) de 
+Hexano:Isopropanol hasta llegar a 1 cm antes del enrase y llevar a sonicar 
+hasta disolución total [6].</li>
+  <li>Colocar el matraz en un baño a 20°C según el termómetro y completar el 
+llenado hasta llegar al enrase [6].</li>
+  <li>Utilizar la solución madre preparada como patrón de calibración en 4 
+niveles según el volumen de inyección asignado [6].</li>
+</ol>
+
+<h2>Desarrollo Completo del Análisis</h2>
+<ul>
+  <li>El pico del ácido graso libre (FFA) en el aceite se identifica por 
+comparación de los tiempos de retención con la curva de calibración [7].</li>
+  <li>Los tiempos de retención correspondientes son: FFA (4.13 - 4.14 min), 
+1,3-DAG (4.85 min) y 1,2-DAG (5.84 - 5.87 min) [7, 8].</li>
+  <li>La cuantificación se basa en la relación entre la respuesta del detector 
+(A = área) y la concentración de la muestra (C), dada por la constante A = k * 
+C^M [8].</li>
+  <li>Debido a que la respuesta del detector ELSD no es lineal a la 
+concentración, se aplican logaritmos para poder rectificar la curva de 
+calibración y así cuantificar los FFA y DAG [8].</li>
+  <li>Graficando el logaritmo del área vs el logaritmo de la concentración se 
+obtiene una recta, de donde se toman los parámetros de la pendiente (m) y la 
+ordenada al origen (b) mediante el método de mínimos cuadrados [8].</li>
+  <li>El coeficiente de determinación R2 no debe ser inferior a 0.99; de lo 
+contrario, se deben repetir las inyecciones de los puntos de la curva o 
+preparar nuevos por riesgo de contaminación [8].</li>
+</ul>
+
+<h2>Cálculos (Fórmulas)</h2>
+<table border='1'>
+  <tr>
+    <th>Descripción del Cálculo</th>
+    <th>Fórmula Aplicada</th>
+  </tr>
+  <tr>
+    <td>Concentración de los niveles de la curva de calibración [9]</td>
+    <td>Concentración = (peso del std (mg) * Volumen de inyección del método 
+(µl) / Volumen de inyección de la muestra de aceite (5ul)) / 100 ml</td>
+  </tr>
+  <tr>
+    <td>Ejemplo práctico para estándar FFA (Método Fatty Acid 1) [7]</td>
+    <td>FFA = ((60 mg * 99/100) / 50 ml ) * 1µl / 5 µl = 0.2376 mg/ml</td>
+  </tr>
+  <tr>
+    <td>Concentración final de la muestra rectificada con logaritmos [8]</td>
+    <td>C = 10 ^ ((log (A) – b ) / m ) * 100 / m1</td>
+  </tr>
+</table>
+<ul>
+  <li><strong>Variables para la fórmula final:</strong> <strong>C</strong> es 
+la concentración en %; <strong>A</strong> es el área del FFA en el 
+cromatograma; <strong>b</strong> es el Log k (ordenada al origen); 
+<strong>m</strong> es la pendiente de la curva de calibración; y 
+<strong>m1</strong> es el peso inicial de la muestra en mg [8].</li>
+</ul>
+
+<h2>Observaciones Extraídas</h2>
+<ul>
+  <li>Para el proceso, se deben crear 5 métodos de análisis en el equipo 
+("FATTY ACID" para las muestras y "FATTY ACID de 1 a 4" para cada nivel de la 
+curva), siendo idénticos entre sí salvo por el volumen de inyección, que varía 
+de 1 a 6 µl [5].</li>
+  <li>Al momento de calcular el delta de ácidos grasos en el aceite, se 
+considera el valor como cero cuando el resultado arroja cifras negativas 
+[10].</li>
+  <li>La respuesta del detector ELSD se ve sensiblemente afectada por los 
+cambios de temperatura, por lo tanto, es indispensable controlar que la sala de
+cromatografía opere dentro del rango de 20°C a 24°C [10].</li>
+  <li>Durante el manejo de solventes orgánicos (mezcla de hexano e 
+isopropanol), existe riesgo para la salud por contacto e inhalación. Es 
+obligatorio el uso de EPP (guantes de nitrilo/látex, lentes de seguridad) y 
+realizar la tarea bajo una campana de extracción [11].</li>
+</ul>
+
+Conversation ID: 0ecb54ad-2cdd-4e95-a757-066642866012
+Use --conversation-id for follow-up questions
+        </div>
+    </main>
+</body>
+</html>
